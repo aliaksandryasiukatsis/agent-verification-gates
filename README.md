@@ -1,11 +1,11 @@
 # Agent Verification Gates
 
-[![CI](https://github.com/alexandryasukaitisss-cmd/agent-verification-gates/actions/workflows/ci.yml/badge.svg)](https://github.com/alexandryasukaitisss-cmd/agent-verification-gates/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/alexandryasukaitisss-cmd/agent-verification-gates)](https://github.com/alexandryasukaitisss-cmd/agent-verification-gates/releases)
+[![CI](https://github.com/aliaksandryasiukatsis/agent-verification-gates/actions/workflows/ci.yml/badge.svg)](https://github.com/aliaksandryasiukatsis/agent-verification-gates/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/aliaksandryasiukatsis/agent-verification-gates)](https://github.com/aliaksandryasiukatsis/agent-verification-gates/releases)
 [![Node 20+](https://img.shields.io/badge/Node.js-20%2B-339933?logo=node.js)](package.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-[Русский](README.ru.md) · [Releases](https://github.com/alexandryasukaitisss-cmd/agent-verification-gates/releases) · [MIT](LICENSE)
+[Русский](README.ru.md) · [Releases](https://github.com/aliaksandryasiukatsis/agent-verification-gates/releases) · [MIT](LICENSE)
 
 **Zero-dependency verification guardrails for AI coding-agent repair loops — deterministic finding ledger, anti-loop stall & oscillation detection, scope growth budgets, read-only git tree integrity hashes, and UI evidence manifest checks.**
 
@@ -16,13 +16,13 @@ Autonomous coding agents fail in predictable ways when left in a `write → test
 ## Try it in 5 seconds (zero install)
 
 ```sh
-npx -y github:alexandryasukaitisss-cmd/agent-verification-gates demo
+npx -y github:aliaksandryasiukatsis/agent-verification-gates demo
 ```
 
 Or install directly in any Node.js 20+ project:
 
 ```sh
-npm install github:alexandryasukaitisss-cmd/agent-verification-gates
+npm install github:aliaksandryasiukatsis/agent-verification-gates
 ```
 
 ## Four Verification Primitives

@@ -1,11 +1,11 @@
 # Agent Verification Gates
 
-[![CI](https://github.com/alexandryasukaitisss-cmd/agent-verification-gates/actions/workflows/ci.yml/badge.svg)](https://github.com/alexandryasukaitisss-cmd/agent-verification-gates/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/alexandryasukaitisss-cmd/agent-verification-gates)](https://github.com/alexandryasukaitisss-cmd/agent-verification-gates/releases)
+[![CI](https://github.com/aliaksandryasiukatsis/agent-verification-gates/actions/workflows/ci.yml/badge.svg)](https://github.com/aliaksandryasiukatsis/agent-verification-gates/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/aliaksandryasiukatsis/agent-verification-gates)](https://github.com/aliaksandryasiukatsis/agent-verification-gates/releases)
 [![Node 20+](https://img.shields.io/badge/Node.js-20%2B-339933?logo=node.js)](package.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-[English](README.md) · [Релизы](https://github.com/alexandryasukaitisss-cmd/agent-verification-gates/releases) · [MIT](LICENSE)
+[English](README.md) · [Релизы](https://github.com/aliaksandryasiukatsis/agent-verification-gates/releases) · [MIT](LICENSE)
 
 **Библиотека проверок без зависимостей для циклов исправлений AI coding-агентов: детерминированный журнал замечаний, детектор зацикливания и регрессий, бюджеты роста диффа, контроль неизменности git-дерева и валидация манифестов UI-скриншотов.**
 
@@ -16,13 +16,13 @@
 ## Быстрый запуск (без клонирования)
 
 ```sh
-npx -y github:alexandryasukaitisss-cmd/agent-verification-gates demo
+npx -y github:aliaksandryasiukatsis/agent-verification-gates demo
 ```
 
 Установка в проект:
 
 ```sh
-npm install github:alexandryasukaitisss-cmd/agent-verification-gates
+npm install github:aliaksandryasiukatsis/agent-verification-gates
 ```
 
 ## Четыре примитива верификации
